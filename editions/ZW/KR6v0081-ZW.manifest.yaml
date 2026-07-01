@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6v0081/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0081/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 地藏菩薩十齋日
+  identifiers:
+    krp: KR6v0081
+    cbeta: ZW07n0064e
+    cbeta_old_id: ZW07n0064e
+    authorityid: CA0008480
+    json_key: ZW0064e
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW07/ZW07n0064e.xml
+    old_id: ZW07n0064e
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0081_001-ZW.yaml, hash: 'sha256:23e0c90eb89f79a947f3a4079c9db7e2e128c37472500c23bb8fbb204770b07d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0081_001-ZW.markers.yaml, hash: 'sha256:80f853207826ada077b47dd31e32a10daa8e4b458b33ddd27ec45c4752fea474'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0081_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 326
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0081_ZW_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 錄文五
+  type: mulu
+  level: 1
+hash: sha256:d9dcaab5501a04c8288e3e3b9a967340a83a371e35bdafda9cf590df94d87a56
