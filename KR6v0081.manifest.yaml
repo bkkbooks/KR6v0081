@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0081/v1
 canonical_location: https://kanripo.org/bkk/KR6v0081/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 地藏菩薩十齋日
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR6v0081_001.yaml, hash: 'sha256:23e0c90eb89f79a947f3a4079c9db7e2e128c37472500c23bb8fbb204770b07d'}
+  - {seq: 1, filename: KR6v0081_001.yaml, hash: 'sha256:a3cb977a147769ad1aaa9f54ace8c3ddad9dc8cf9e8b7a2fb119bc9ca2429435'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0081_001.markers.yaml, hash: 'sha256:98d104442162ceb447827abbd2589b15739a010b80e718790a935a727ec81fd8'}
+  - {seq: 1, role: markers, filename: assets/KR6v0081_001.markers.yaml, hash: 'sha256:0ab19b81f03d96c94723e9784a38e16621efa325939229ee268ddbf9dcf1fafc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,6 +40,9 @@ table_of_contents:
   label: 錄文五
   type: mulu
   level: 1
-hash: sha256:478e991adacf728089de3d2090ff0ec3872ee69d65423a8c8c9a6a89f9aca5d6
+hash: sha256:08a03a2b68862c3a9a098890aeee55268bed9b4bff336193baa38f3ac9914409
 editions:
 - short: ZW
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
